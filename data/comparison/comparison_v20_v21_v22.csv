@@ -1,0 +1,134 @@
+item,metric,unit,v2.0,v2.1,v2.2
+downshift,ground-loop 86 BPM modulation depth,%,8.77,0.08,0.1
+downshift,ground-loop median step at 86 BPM beat positions,dB,2.26,0.05,0.15
+downshift,ground-loop largest 80 ms rise,dB,3.41,1.78,1.68
+downshift,ground-loop xfade_level_max_db,dB,3.03,2.62,0.48
+downshift,ground-loop rest_level_p99_db,dB,1.8,0.52,0.72
+downshift,"downshift envelope autocorrelation, 0-180 s, lag of 55 BPM",r,-0.072,-0.011,0.23
+downshift,"downshift envelope autocorrelation, 0-180 s, lag of 70 BPM",r,-0.067,-0.068,0.312
+downshift,"downshift envelope autocorrelation, 0-180 s, lag of 86 BPM",r,0.381,0.236,0.648
+downshift,"downshift envelope autocorrelation, 0-180 s, lag of 100 BPM",r,0.156,0.126,0.618
+downshift,"downshift envelope autocorrelation, 0-180 s, lag of 120 BPM",r,0.024,0.109,0.484
+downshift,"downshift envelope autocorrelation, 600-690 s, lag of 55 BPM",r,0.045,0.166,0.289
+downshift,"downshift envelope autocorrelation, 600-690 s, lag of 70 BPM",r,-0.033,-0.038,0.18
+downshift,"downshift envelope autocorrelation, 600-690 s, lag of 86 BPM",r,0.327,0.114,0.375
+downshift,"downshift envelope autocorrelation, 600-690 s, lag of 100 BPM",r,0.19,0.19,0.353
+downshift,"downshift envelope autocorrelation, 600-690 s, lag of 120 BPM",r,0.067,0.159,0.265
+nap,opening_2_120: rms_dbfs,dBFS,-17.87,-18.45,-18.44
+nap,opening_2_120: centroid_hz,Hz,231.33,198.11,196.76
+nap,opening_2_120: lowpass_hz_median,Hz,2572.76,1654.84,1654.84
+nap,opening_2_120: share_pct_650_1800,%,1.16,0.81,0.64
+nap,opening_90_120: rms_dbfs,dBFS,-17.85,-18.62,-18.6
+nap,opening_90_120: centroid_hz,Hz,229.49,183.21,183.86
+nap,opening_90_120: lowpass_hz_median,Hz,2553.64,958.16,958.16
+nap,opening_90_120: share_pct_650_1800,%,0.91,0.36,0.35
+nap,middle_120_780: rms_dbfs,dBFS,-18.07,-18.7,-21.32
+nap,middle_120_780: centroid_hz,Hz,216.34,174.69,216.82
+nap,middle_120_780: lowpass_hz_median,Hz,2546.76,700.26,700.26
+nap,middle_120_780: share_pct_650_1800,%,0.87,0.23,0.29
+nap,wake_780_870: rms_dbfs,dBFS,-18.13,-19.04,-19.24
+nap,wake_780_870: centroid_hz,Hz,211.92,348.71,222.41
+nap,wake_780_870: lowpass_hz_median,Hz,3297.95,1686.48,680.59
+nap,wake_780_870: share_pct_650_1800,%,0.82,9.5,0.14
+nap,wake_850_870: rms_dbfs,dBFS,-18.14,-18.58,-18.01
+nap,wake_850_870: centroid_hz,Hz,218.53,393.33,228.79
+nap,wake_850_870: lowpass_hz_median,Hz,3297.95,2474.0,680.59
+nap,wake_850_870: share_pct_650_1800,%,0.97,15.66,0.14
+nap,wake_874_894: rms_dbfs,dBFS,-20.99,-18.12,-17.24
+nap,wake_874_894: centroid_hz,Hz,209.36,417.22,232.5
+nap,wake_874_894: lowpass_hz_median,Hz,3297.95,3014.0,680.59
+nap,wake_874_894: share_pct_650_1800,%,0.69,17.35,0.13
+nap,last6_894_900: rms_dbfs,dBFS,-33.97,-21.21,-20.73
+nap,last6_894_900: centroid_hz,Hz,253.95,438.11,250.46
+nap,last6_894_900: lowpass_hz_median,Hz,3297.95,3306.5,680.59
+nap,last6_894_900: share_pct_650_1800,%,0.83,20.88,0.23
+nap,chime_900_911: rms_dbfs,dBFS,-31.51,-25.9,-25.26
+nap,chime_900_911: centroid_hz,Hz,125.89,276.57,243.6
+nap,chime_900_911: lowpass_hz_median,Hz,3297.95,3399.19,680.59
+nap,chime_900_911: share_pct_650_1800,%,0.0,0.03,0.0
+nap,wake_780_870: level re middle_120_780 of same release,dB,-0.07,-0.34,2.08
+nap,wake_874_894: level re middle_120_780 of same release,dB,-2.92,0.58,4.07
+nap,end region: largest 80 ms rise (ungated indicator),dB,15.74,32.1,39.28
+nap,"nap end: largest 80 ms rise, later level above -60 dBFS",,9.24,32.1,44.93
+nap,"nap end: largest 80 ms rise, later level above -50 dBFS",,2.76,32.1,22.42
+nap,"nap end: largest 80 ms rise, later level above -40 dBFS",,1.87,32.1,3.58
+nap,nap chime: time after 900 s to within 20 dB of its peak,,0.72,0.01,0.8
+nap,nap chime: time after 900 s to within 3 dB of its peak,,2.49,0.08,2.18
+nap,nap: lowest 50 ms level between 899 and 901 s,,-78.6,-61.3,-96.0
+tinnitus,"downshift: RMS change, layer on vs off",dB,0.015,0.725,1.256
+tinnitus,"downshift: share above 2 kHz, layer on",%,0.012,0.692,0.036
+tinnitus,"downshift: share 650-1800 Hz, layer on",%,0.091,0.723,1.633
+tinnitus,"nap: RMS change, layer on vs off",dB,0.043,3.099,2.431
+tinnitus,"nap: share above 2 kHz, layer on",%,0.177,1.414,0.034
+tinnitus,"nap: share 650-1800 Hz, layer on",%,0.924,1.859,1.617
+tinnitus,"deep: RMS change, layer on vs off",dB,0.057,2.07,1.686
+tinnitus,"deep: share above 2 kHz, layer on",%,0.013,1.149,0.027
+tinnitus,"deep: share 650-1800 Hz, layer on",%,0.028,1.118,1.275
+tinnitus,"bridge: RMS change, layer on vs off",dB,0.071,3.9,1.333
+tinnitus,"bridge: share above 2 kHz, layer on",%,0.826,1.852,0.107
+tinnitus,"bridge: share 650-1800 Hz, layer on",%,4.1,2.988,4.291
+tinnitus,noise buffer: seeds,,100.0,100.0,100.0
+tinnitus,noise buffer: seeds_step_exceeds_all_interior,,66.0,0.0,0.0
+tinnitus,noise buffer: median_end_start_step,,0.1056,0.0287,0.0287
+tinnitus,noise buffer: median_interior_step,,0.0313,0.0286,0.0286
+tinnitus,noise buffer: max_step_over_interior_max,,7.5577,0.7132,0.7132
+anti-rumination,lowpass_hz_min_after_5s,,1600.03,1084.62,1084.62
+anti-rumination,lowpass_hz_max_after_5s,,1639.36,1139.41,1139.41
+anti-rumination,lowpass_first_t_at_or_below_1200,,never,1.0,1.0
+anti-rumination,rolloff95_hz,Hz,175.78,175.78,175.78
+anti-rumination,centroid_hz,Hz,124.68,124.96,124.96
+routing,backup media element through both siren filters,bool,False,True,path removed
+routing,closing sound through both siren filters,bool,False,True,True
+routing,unlock media element through both siren filters,bool,False,False,True
+status flag,safetyGuard normal,bool,True,True,True
+status flag,safetyGuard with_both_filter_gains_0dB,bool,True,True,False
+status flag,safetyGuard after_gains_restored,bool,True,True,True
+status flag,safetyGuard with_parallel_bypass_added,bool,True,True,True
+status flag,safetyGuard with_filter_output_disconnected,bool,True,True,False
+training seams,training-ground: seam_signed_step_db,dB,16.093,14.122,12.634
+training seams,training-ground: beat_signed_step_median_db,dB,13.806,13.803,13.806
+training seams,training-ground: first_beat_level_re_median_db,dB,0.369,1.764,0.027
+training seams,training-ground: second_diff_transient_ratio,,0.278,0.263,0.264
+training seams,training-breath: seam_signed_step_db,dB,1.328,1.071,-0.463
+training seams,training-breath: beat_signed_step_median_db,dB,3.644,3.644,3.644
+training seams,training-breath: first_beat_level_re_median_db,dB,-0.72,1.424,-0.605
+training seams,training-breath: second_diff_transient_ratio,,0.077,0.077,0.077
+training seams,training-mask: seam_signed_step_db,dB,3.979,4.597,0.623
+training seams,training-mask: beat_signed_step_median_db,dB,3.711,3.711,-0.087
+training seams,training-mask: first_beat_level_re_median_db,dB,0.05,0.054,0.023
+training seams,training-mask: second_diff_transient_ratio,,3.713,3.713,0.253
+loops,12 original frontline files: highest seam level-step percentile,pct,95.88,96.18,95.33
+loops,12 original frontline files: highest second-difference ratio,,0.6,0.6,0.6
+loops,12 original frontline files: highest crossfade-region level,dB,3.03,3.02,3.02
+loops,downshift-breath seam sample-step percentile,pct,7.67,7.67,100.0
+loops,all files: highest second-difference ratio,,3.71,3.71,0.95
+loops,number of loop and unlock files,count,22,22,25
+loops,files changed relative to v2.0,count,0,4,9
+session,downshift: rms_dbfs,dBFS,-13.8354,-13.7891,-12.4935
+session,downshift: peak_dbfs,dBFS,-2.78,-2.7458,-2.3416
+session,downshift: centroid_hz,Hz,122.7122,122.7912,122.7782
+session,downshift: share_pct_650_1800,%,0.082,0.0809,0.057
+session,downshift: share_pct_gt2000,%,0.0051,0.0051,0.0036
+session,downshift: rise80ms_max_db,dB,4.4062,4.0234,3.2954
+session,"downshift: siren filters, 650-1800 Hz reduction",dB,8.64,8.64,8.63
+session,nap: rms_dbfs,dBFS,-18.045,-18.6967,-20.5555
+session,nap: peak_dbfs,dBFS,-4.3151,-5.2351,-5.8022
+session,nap: centroid_hz,Hz,218.0086,194.652,213.1595
+session,nap: share_pct_650_1800,%,0.9091,1.1956,0.342
+session,nap: share_pct_gt2000,%,0.1606,0.0125,0.0064
+session,nap: rise80ms_max_db,dB,3.3124,3.7524,3.6663
+session,"nap: siren filters, 650-1800 Hz reduction",dB,8.1,7.31,7.62
+session,deep: rms_dbfs,dBFS,-16.9355,-16.9045,-16.9044
+session,deep: peak_dbfs,dBFS,-3.6399,-3.6103,-3.6099
+session,deep: centroid_hz,Hz,124.6805,124.9578,124.9589
+session,deep: share_pct_650_1800,%,0.0089,0.0102,0.0102
+session,deep: share_pct_gt2000,%,0.0,0.0,0.0
+session,deep: rise80ms_max_db,dB,3.9982,3.9985,3.9992
+session,"deep: siren filters, 650-1800 Hz reduction",dB,6.84,6.81,6.81
+session,bridge: rms_dbfs,dBFS,-19.9422,-19.9422,-19.8942
+session,bridge: peak_dbfs,dBFS,-5.5189,-5.519,-5.5451
+session,bridge: centroid_hz,Hz,230.835,230.8349,219.087
+session,bridge: share_pct_650_1800,%,4.1373,4.1373,4.8169
+session,bridge: share_pct_gt2000,%,0.8117,0.8117,0.1244
+session,bridge: rise80ms_max_db,dB,3.4662,3.4662,3.492
+session,"bridge: siren filters, 650-1800 Hz reduction",dB,8.2,8.2,8.2

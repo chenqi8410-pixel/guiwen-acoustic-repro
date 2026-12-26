@@ -1,0 +1,193 @@
+{
+  "version": "v2.1",
+  "chrome": "157.0.8103.78",
+  "downshift": {
+    "ac_86_0_180": 0.23568258367253447,
+    "ac_cmd_0_180": 0.23568258367253447,
+    "ac_86_600_690": 0.11375867160803181,
+    "ac_cmd_600_690": 0.16556151070677233,
+    "ground_wav_86bpm_modulation_depth_pct": 0.08464686596830441,
+    "ground_wav_median_beat_onset_step_db": 0.04869573123692472,
+    "ground_wav_rise80ms_max_db": 1.7753999421136974
+  },
+  "nap": {
+    "end_region_rise80ms_max_db": 32.10335740634952,
+    "end_region_rise_at_s": 900.03
+  },
+  "nap_phases": [
+    {
+      "phase": "opening_2_120",
+      "rms_dbfs": -18.45296695852655,
+      "peak_dbfs": -5.799703121185303,
+      "centroid_hz": 198.10988052741175,
+      "share_pct_110_400": 68.19597625732422,
+      "share_pct_650_1800": 0.8126553297042847,
+      "share_pct_gt2000": 0.04923367127776146,
+      "bandlevel_db_400_650": -29.21115708944923,
+      "lowpass_hz_median": 1654.838134765625,
+      "median_note_gap_s": 2.692699999999988
+    },
+    {
+      "phase": "opening_90_120",
+      "rms_dbfs": -18.62318529941145,
+      "peak_dbfs": -6.170866012573242,
+      "centroid_hz": 183.21124556433097,
+      "share_pct_110_400": 68.35111999511719,
+      "share_pct_650_1800": 0.35543373227119446,
+      "share_pct_gt2000": 2.22903963731369e-05,
+      "bandlevel_db_400_650": -29.969707463255112,
+      "lowpass_hz_median": 958.1574401855469,
+      "median_note_gap_s": 2.5970999999999975
+    },
+    {
+      "phase": "middle_120_780",
+      "rms_dbfs": -18.696879452047632,
+      "peak_dbfs": -6.326869010925293,
+      "centroid_hz": 174.6852776697435,
+      "share_pct_110_400": 68.693603515625,
+      "share_pct_650_1800": 0.22753475606441498,
+      "share_pct_gt2000": 2.705382655676658e-07,
+      "bandlevel_db_400_650": -30.631575317915892,
+      "lowpass_hz_median": 700.25634765625,
+      "median_note_gap_s": 5.369599999999991
+    },
+    {
+      "phase": "wake_780_870",
+      "rms_dbfs": -19.03702110511301,
+      "peak_dbfs": -5.235073566436768,
+      "centroid_hz": 348.7082556263824,
+      "share_pct_110_400": 61.794921875,
+      "share_pct_650_1800": 9.496747970581055,
+      "share_pct_gt2000": 0.05708504095673561,
+      "bandlevel_db_400_650": -25.809801401274918,
+      "lowpass_hz_median": 1686.4803466796875,
+      "median_note_gap_s": 5.83260000000007
+    },
+    {
+      "phase": "wake_850_870",
+      "rms_dbfs": -18.579933668827632,
+      "peak_dbfs": -6.0958967208862305,
+      "centroid_hz": 393.3264920618564,
+      "share_pct_110_400": 56.87773132324219,
+      "share_pct_650_1800": 15.659168243408203,
+      "share_pct_gt2000": 0.20323561131954193,
+      "bandlevel_db_400_650": -25.25718547929295,
+      "lowpass_hz_median": 2474.0048828125,
+      "median_note_gap_s": 5.536600000000021
+    },
+    {
+      "phase": "wake_874_894",
+      "rms_dbfs": -18.118183049764415,
+      "peak_dbfs": -3.811811923980713,
+      "centroid_hz": 417.2177770109523,
+      "share_pct_110_400": 53.98722839355469,
+      "share_pct_650_1800": 17.34872817993164,
+      "share_pct_gt2000": 0.2888043522834778,
+      "bandlevel_db_400_650": -24.386867767645768,
+      "lowpass_hz_median": 3014.0048828125,
+      "median_note_gap_s": 5.936149999999998
+    },
+    {
+      "phase": "last6_894_900",
+      "rms_dbfs": -21.20991198030302,
+      "peak_dbfs": -7.155080318450928,
+      "centroid_hz": 438.1135461881365,
+      "share_pct_110_400": 51.59469985961914,
+      "share_pct_650_1800": 20.88093376159668,
+      "share_pct_gt2000": 0.24403001368045807,
+      "bandlevel_db_400_650": -27.353315754555062,
+      "lowpass_hz_median": 3306.5048828125,
+      "median_note_gap_s": NaN
+    },
+    {
+      "phase": "chime_900_911",
+      "rms_dbfs": -25.90111540138591,
+      "peak_dbfs": -10.42171573638916,
+      "centroid_hz": 276.57217156066565,
+      "share_pct_110_400": 93.90579986572266,
+      "share_pct_650_1800": 0.03451427072286606,
+      "share_pct_gt2000": 0.008866945281624794,
+      "bandlevel_db_400_650": -38.310912045674385,
+      "lowpass_hz_median": 3399.1943359375,
+      "median_note_gap_s": NaN
+    }
+  ],
+  "antirumination": {
+    "ild_min_db": -3.9336998613952687,
+    "ild_max_db": 8.118760985783302,
+    "ild_abs_p95_db": 6.962767469596032,
+    "ild_dominant_periods_s": [
+      57.1119825708061,
+      90.08384879725087
+    ],
+    "corr_median": 0.28924433979273195,
+    "gt2000_share_max_pct": 8.71428866844326e-08,
+    "lowpass_hz_min_after_5s": 1084.62255859375,
+    "lowpass_hz_max_after_5s": 1139.40869140625,
+    "lowpass_hz_max_all": 2403.17822265625,
+    "lowpass_first_t_at_or_below_1200": 1.0
+  },
+  "noise_buffer": {
+    "seeds": 100,
+    "seeds_step_exceeds_all_interior": 0,
+    "seeds_step_above_p999": 0,
+    "median_end_start_step": 0.028741583228111267,
+    "median_interior_step": 0.02856694906949997,
+    "max_step_over_interior_max": 0.71315668867113,
+    "median_step_percentile": 49.51197662487826
+  },
+  "determinism": {
+    "same_seed_residual_db": [
+      -101.44059310241136,
+      -102.96924102300937
+    ],
+    "seed_range": {
+      "rms_dbfs": [
+        -19.942214795247665,
+        -18.562161375023276
+      ],
+      "centroid_hz": [
+        204.89088616370438,
+        233.0414494414672
+      ],
+      "share_pct_650_1800": [
+        1.6298737525939941,
+        4.576265335083008
+      ],
+      "share_pct_gt2000": [
+        0.5858716368675232,
+        0.8116938471794128
+      ]
+    }
+  },
+  "siren_in_chain": [
+    {
+      "mode": "downshift",
+      "band650_1800_reduction_db": 8.637397766113281,
+      "total_level_change_db": -0.19911044351606932,
+      "band110_400_change_db": -0.25596795618223567,
+      "median_abs_dev_from_analytic_db_650_1800": 0.0005527942509413464
+    },
+    {
+      "mode": "nap",
+      "band650_1800_reduction_db": 7.313373565673828,
+      "total_level_change_db": -0.827034688198161,
+      "band110_400_change_db": -0.43720339356141835,
+      "median_abs_dev_from_analytic_db_650_1800": 0.0007765662614946933
+    },
+    {
+      "mode": "deep",
+      "band650_1800_reduction_db": 6.812705993652344,
+      "total_level_change_db": -0.1723207470727992,
+      "band110_400_change_db": -0.20538608736894304,
+      "median_abs_dev_from_analytic_db_650_1800": 0.0007472068233536078
+    },
+    {
+      "mode": "bridge",
+      "band650_1800_reduction_db": 8.202571868896484,
+      "total_level_change_db": -1.4300867428078945,
+      "band110_400_change_db": -0.3935915167746664,
+      "median_abs_dev_from_analytic_db_650_1800": 0.0007117071282927157
+    }
+  ]
+}

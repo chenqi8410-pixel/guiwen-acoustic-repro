@@ -1,0 +1,30 @@
+{
+  "unlock": {
+    "media_element_in_graph": true,
+    "all_paths_through_siren_filters": true
+  },
+  "fallback": {
+    "backup_path_exists": false,
+    "all_paths_through_siren_filters": null
+  },
+  "chime": {
+    "oscillators": 4,
+    "frequencies_hz": [
+      196,
+      246.9,
+      293.7,
+      392
+    ],
+    "all_paths_through_siren_filters": true
+  },
+  "tinnitus": {
+    "gain_node_all_paths_through_siren_filters": true
+  },
+  "safetyGuard": {
+    "normal": true,
+    "with_both_filter_gains_0dB": false,
+    "after_gains_restored": true,
+    "with_parallel_bypass_added": true,
+    "with_filter_output_disconnected": false
+  }
+}

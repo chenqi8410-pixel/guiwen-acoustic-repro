@@ -1,0 +1,5 @@
+mode,delta_rms_dbfs,delta_peak_dbfs,delta_bandlevel_db_110_400,delta_bandlevel_db_650_1800,delta_bandlevel_db_gt2000,delta_centroid_hz
+downshift,0.01543,0.02043,0.01251,0.47589,3.53272,0.42755
+nap,0.04301,-0.00257,0.02435,0.11571,0.4532,0.13679
+deep,0.05671,0.10815,0.04412,5.11447,67.7316,0.79074
+bridge,0.07054,0.15265,0.05071,0.03099,0.14605,-0.14979

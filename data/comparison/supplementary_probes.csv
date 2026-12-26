@@ -1,0 +1,49 @@
+release,probe,value,unit
+v2.0,"nap end: largest 80 ms rise, later level above -60 dBFS",9.24,dB
+v2.0,"nap end: largest 80 ms rise, later level above -50 dBFS",2.76,dB
+v2.0,"nap end: largest 80 ms rise, later level above -40 dBFS",1.87,dB
+v2.0,nap chime: time after 900 s to within 20 dB of its peak,0.72,s
+v2.0,nap chime: time after 900 s to within 3 dB of its peak,2.49,s
+v2.0,nap: lowest 50 ms level between 899 and 901 s,-78.6,dBFS
+v2.0,"downshift envelope autocorrelation, 0-180 s, lag of 55 BPM",-0.072,r
+v2.0,"downshift envelope autocorrelation, 0-180 s, lag of 70 BPM",-0.067,r
+v2.0,"downshift envelope autocorrelation, 0-180 s, lag of 86 BPM",0.381,r
+v2.0,"downshift envelope autocorrelation, 0-180 s, lag of 100 BPM",0.156,r
+v2.0,"downshift envelope autocorrelation, 0-180 s, lag of 120 BPM",0.024,r
+v2.0,"downshift envelope autocorrelation, 600-690 s, lag of 55 BPM",0.045,r
+v2.0,"downshift envelope autocorrelation, 600-690 s, lag of 70 BPM",-0.033,r
+v2.0,"downshift envelope autocorrelation, 600-690 s, lag of 86 BPM",0.327,r
+v2.0,"downshift envelope autocorrelation, 600-690 s, lag of 100 BPM",0.19,r
+v2.0,"downshift envelope autocorrelation, 600-690 s, lag of 120 BPM",0.067,r
+v2.1,"nap end: largest 80 ms rise, later level above -60 dBFS",32.1,dB
+v2.1,"nap end: largest 80 ms rise, later level above -50 dBFS",32.1,dB
+v2.1,"nap end: largest 80 ms rise, later level above -40 dBFS",32.1,dB
+v2.1,nap chime: time after 900 s to within 20 dB of its peak,0.01,s
+v2.1,nap chime: time after 900 s to within 3 dB of its peak,0.08,s
+v2.1,nap: lowest 50 ms level between 899 and 901 s,-61.3,dBFS
+v2.1,"downshift envelope autocorrelation, 0-180 s, lag of 55 BPM",-0.011,r
+v2.1,"downshift envelope autocorrelation, 0-180 s, lag of 70 BPM",-0.068,r
+v2.1,"downshift envelope autocorrelation, 0-180 s, lag of 86 BPM",0.236,r
+v2.1,"downshift envelope autocorrelation, 0-180 s, lag of 100 BPM",0.126,r
+v2.1,"downshift envelope autocorrelation, 0-180 s, lag of 120 BPM",0.109,r
+v2.1,"downshift envelope autocorrelation, 600-690 s, lag of 55 BPM",0.166,r
+v2.1,"downshift envelope autocorrelation, 600-690 s, lag of 70 BPM",-0.038,r
+v2.1,"downshift envelope autocorrelation, 600-690 s, lag of 86 BPM",0.114,r
+v2.1,"downshift envelope autocorrelation, 600-690 s, lag of 100 BPM",0.19,r
+v2.1,"downshift envelope autocorrelation, 600-690 s, lag of 120 BPM",0.159,r
+v2.2,"nap end: largest 80 ms rise, later level above -60 dBFS",44.93,dB
+v2.2,"nap end: largest 80 ms rise, later level above -50 dBFS",22.42,dB
+v2.2,"nap end: largest 80 ms rise, later level above -40 dBFS",3.58,dB
+v2.2,nap chime: time after 900 s to within 20 dB of its peak,0.8,s
+v2.2,nap chime: time after 900 s to within 3 dB of its peak,2.18,s
+v2.2,nap: lowest 50 ms level between 899 and 901 s,-96.0,dBFS
+v2.2,"downshift envelope autocorrelation, 0-180 s, lag of 55 BPM",0.23,r
+v2.2,"downshift envelope autocorrelation, 0-180 s, lag of 70 BPM",0.312,r
+v2.2,"downshift envelope autocorrelation, 0-180 s, lag of 86 BPM",0.648,r
+v2.2,"downshift envelope autocorrelation, 0-180 s, lag of 100 BPM",0.618,r
+v2.2,"downshift envelope autocorrelation, 0-180 s, lag of 120 BPM",0.484,r
+v2.2,"downshift envelope autocorrelation, 600-690 s, lag of 55 BPM",0.289,r
+v2.2,"downshift envelope autocorrelation, 600-690 s, lag of 70 BPM",0.18,r
+v2.2,"downshift envelope autocorrelation, 600-690 s, lag of 86 BPM",0.375,r
+v2.2,"downshift envelope autocorrelation, 600-690 s, lag of 100 BPM",0.353,r
+v2.2,"downshift envelope autocorrelation, 600-690 s, lag of 120 BPM",0.265,r

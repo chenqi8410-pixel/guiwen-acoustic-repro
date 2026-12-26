@@ -1,0 +1,5 @@
+mode,band650_1800_reduction_db,total_level_change_db,band110_400_change_db,median_abs_dev_from_analytic_db_650_1800
+downshift,8.63289,-0.18895,-0.25055,0.00059
+nap,7.61535,-0.85935,-0.51885,0.00076
+deep,6.81293,-0.17233,-0.20539,0.00068
+bridge,8.20363,-1.54065,-0.3955,0.00071
